@@ -8,4 +8,8 @@
 
 5. Menjelaskan proyek ini dalam README untuk panduan pengecekan repository
 
-6. 
+6. Commit semua instruksi dari awal sampai akhir hingga bisa masuk ke repository github
+
+7. Menandai current branch dengan tag v1.0
+
+8. Membuak skrip untuk memindai kata password, digunakan untuk cek apakah repo kita sudah aman atau belum
